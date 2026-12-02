@@ -1,0 +1,14 @@
+# Website React (SPA): alamat seperti /lofts diarahkan ke index.html
+Options -Indexes
+RewriteEngine On
+RewriteCond %{REQUEST_URI} !^/(api|uploads)/
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.html [L]
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 30 days"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+</IfModule>
