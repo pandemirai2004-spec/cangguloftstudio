@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+/*
+ * Tema Canggu Loft Studio: krem + biru laut + coral (dari warna logo).
+ * Nama token lama (night/gold/sand) tetap dipakai supaya halaman admin ikut berganti warna:
+ *   night-* = biru laut tua, gold-* = coral, sand-* = krem/pasir.
+ */
+@theme {
+  --font-sans: "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-script: "Satisfy", "Segoe Script", cursive;
+
+  --color-night-950: #071520;
+  --color-night-900: #0f2c3d;   /* biru laut utama: tombol, judul */
+  --color-night-800: #173c52;
+  --color-night-700: #24546f;
+  --color-gold-300: #f6c9b6;
+  --color-gold-400: #f2a68c;
+  --color-gold-500: #e2785a;    /* coral: aksen utama */
+  --color-gold-600: #d76a4c;
+  --color-gold-700: #c45d40;    /* coral gelap untuk teks di latar terang */
+  --color-gold-soft: #fbe9e1;
+  --color-sand-50: #ebe5d9;     /* latar halaman */
+  --color-sand-100: #e1d6c3;
+  --color-cream: #f8f5ef;       /* latar panel */
+  --color-sky: #d5e7ee;
+  --color-sky-deep: #7fb7cf;
+  --color-ink: #13293a;
+  --color-muted: #5f6b72;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-sand-50 text-ink font-sans antialiased;
+  }
+  ::selection { @apply bg-gold-500 text-white; }
+  [id] { scroll-margin-top: 120px; }
+}
+
+@utility container-x {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+/* panel bersudut bulat (gaya utama halaman) */
+@utility panel {
+  @apply relative overflow-hidden rounded-[22px] sm:rounded-[28px];
+}
+@utility panel-in {
+  @apply px-5 py-12 sm:px-10 sm:py-16 lg:px-16 lg:py-[72px];
+}
+
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold whitespace-nowrap transition disabled:cursor-not-allowed disabled:opacity-60;
+}
+
+@utility btn-primary {
+  @apply btn bg-night-900 text-[#f3efe6] hover:bg-night-800;
+}
+
+@utility btn-accent {
+  @apply btn bg-gold-500 text-white hover:bg-gold-600;
+}
+
+@utility btn-ghost {
+  @apply btn border border-night-900/15 bg-white text-night-900 hover:border-night-900/40;
+}
+
+@utility btn-cream {
+  @apply btn bg-cream text-night-900 hover:bg-white;
+}
+
+@utility field {
+  @apply w-full rounded-xl border border-night-900/15 bg-white px-3.5 py-2.5 text-sm text-ink outline-none transition placeholder:text-muted/70 focus:border-gold-700 focus:ring-2 focus:ring-gold-700/15 disabled:cursor-not-allowed disabled:bg-sand-100 disabled:text-muted;
+}
+
+@utility label {
+  @apply mb-1.5 block text-xs font-semibold text-night-900;
+}
+
+@utility eyebrow {
+  @apply inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-gold-700;
+}
+
+/* tulisan tangan kecil di atas judul ("who we are") */
+@utility script {
+  @apply font-script text-[22px] leading-none text-gold-700 sm:text-2xl;
+}
+
+/* judul serif besar */
+@utility h-serif {
+  @apply font-serif font-medium tracking-[-0.02em] text-night-900;
+}
+
+@utility card {
+  @apply rounded-2xl border border-night-900/8 bg-white shadow-[0_1px_2px_rgba(7,21,32,0.04),0_8px_24px_-12px_rgba(7,21,32,0.12)];
+}
+
+/* Footer: "Canggu Loft Studio" besar selebar panel */
+.footer-word {
+  font-size: 11.6cqw;
+  background-image: linear-gradient(180deg, #bfe0ee 0%, #4f8fb0 42%, rgba(79, 143, 176, 0.12) 88%, rgba(79, 143, 176, 0) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+/* muncul halus saat digulir (lihat components/Reveal.jsx) */
+.reveal { opacity: 0; transform: translateY(18px); transition: opacity .8s cubic-bezier(.22,1,.36,1), transform .8s cubic-bezier(.22,1,.36,1); }
+.reveal.in { opacity: 1; transform: none; }
+.hero-in { animation: hero-in 1s cubic-bezier(0.22, 1, 0.36, 1) both; }
+@keyframes hero-in { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+@keyframes hero-zoom { from { transform: scale(1.08); } to { transform: scale(1); } }
+.hero-zoom { animation: hero-zoom 2.4s cubic-bezier(0.22, 1, 0.36, 1) both; }
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .hero-in, .hero-zoom { animation: none; }
+}
+
+/* input tanggal: ikon kalender bawaan disembunyikan, seluruh kolom bisa diklik */
+.date-plain::-webkit-calendar-picker-indicator { opacity: 0; position: absolute; inset: 0; width: 100%; height: 100%; cursor: pointer; }

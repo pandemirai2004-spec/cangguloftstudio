@@ -1,0 +1,812 @@
+{
+ "id": {
+  "properties": [
+   {
+    "id": 1,
+    "beds24_property_id": null,
+    "name": "Canggu Loft Studio",
+    "slug": "canggu-loft-studio",
+    "area_id": 1,
+    "type": "apartment",
+    "short_description": "",
+    "address": "Jl. Uma Dwi No. 99, Canggu, Kec. Kuta Utara, Kabupaten Badung, Bali 80361",
+    "latitude": -8.6232645,
+    "longitude": 115.1505559,
+    "base_price": 650000,
+    "max_guests": 4,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "cover_image": null,
+    "check_in_time": "14:00",
+    "check_out_time": "12:00",
+    "is_featured": true,
+    "is_active": true,
+    "sort_order": 1,
+    "area_name": "Canggu",
+    "area_slug": "canggu",
+    "from_price": 650000,
+    "amenities": [
+     {
+      "id": 11,
+      "name": "Kolam renang bersama",
+      "icon": "waves",
+      "category": "property"
+     },
+     {
+      "id": 12,
+      "name": "Taman tropis",
+      "icon": "trees",
+      "category": "property"
+     },
+     {
+      "id": 13,
+      "name": "Parkir",
+      "icon": "car",
+      "category": "property"
+     },
+     {
+      "id": 15,
+      "name": "Housekeeping",
+      "icon": "sparkles",
+      "category": "service"
+     },
+     {
+      "id": 16,
+      "name": "Sewa motor",
+      "icon": "bike",
+      "category": "service"
+     },
+     {
+      "id": 17,
+      "name": "Antar-jemput bandara",
+      "icon": "plane",
+      "category": "service"
+     }
+    ],
+    "promo_labels": [
+     "Weekly Stay",
+     "Monthly Stay",
+     "Early Bird"
+    ]
+   }
+  ],
+  "details": {
+   "canggu-loft-studio": {
+    "id": 1,
+    "beds24_property_id": null,
+    "name": "Canggu Loft Studio",
+    "slug": "canggu-loft-studio",
+    "area_id": 1,
+    "type": "apartment",
+    "short_description": "",
+    "address": "Jl. Uma Dwi No. 99, Canggu, Kec. Kuta Utara, Kabupaten Badung, Bali 80361",
+    "latitude": -8.6232645,
+    "longitude": 115.1505559,
+    "base_price": 650000,
+    "max_guests": 4,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "cover_image": null,
+    "check_in_time": "14:00",
+    "check_out_time": "12:00",
+    "is_featured": true,
+    "is_active": true,
+    "sort_order": 1,
+    "area_name": "Canggu",
+    "area_slug": "canggu",
+    "from_price": 650000,
+    "amenities": [
+     {
+      "id": 11,
+      "name": "Kolam renang bersama",
+      "icon": "waves",
+      "category": "property"
+     },
+     {
+      "id": 12,
+      "name": "Taman tropis",
+      "icon": "trees",
+      "category": "property"
+     },
+     {
+      "id": 13,
+      "name": "Parkir",
+      "icon": "car",
+      "category": "property"
+     },
+     {
+      "id": 15,
+      "name": "Housekeeping",
+      "icon": "sparkles",
+      "category": "service"
+     },
+     {
+      "id": 16,
+      "name": "Sewa motor",
+      "icon": "bike",
+      "category": "service"
+     },
+     {
+      "id": 17,
+      "name": "Antar-jemput bandara",
+      "icon": "plane",
+      "category": "service"
+     }
+    ],
+    "promo_labels": [
+     "Weekly Stay",
+     "Monthly Stay",
+     "Early Bird"
+    ],
+    "description": "",
+    "area_tagline": "",
+    "area_description": "",
+    "images": [],
+    "rooms": [
+     {
+      "id": 1,
+      "name": "One Bedroom Loft",
+      "description": "Loft dua lantai yang terang: kamar tidur di atas, ruang tamu, ruang makan dan dapur di bawah. Cocok untuk pasangan dan solo traveller.",
+      "max_guests": 2,
+      "bed_type": "1 Queen",
+      "size_sqm": 40,
+      "base_price": 650000,
+      "weekend_price": null,
+      "cover_image": null,
+      "amenities": [
+       {
+        "id": 1,
+        "name": "Wi-Fi cepat",
+        "icon": "wifi",
+        "category": "room"
+       },
+       {
+        "id": 2,
+        "name": "AC",
+        "icon": "snowflake",
+        "category": "room"
+       },
+       {
+        "id": 3,
+        "name": "Smart TV",
+        "icon": "tv",
+        "category": "room"
+       },
+       {
+        "id": 4,
+        "name": "Kamar mandi shower",
+        "icon": "shower-head",
+        "category": "room"
+       },
+       {
+        "id": 5,
+        "name": "Dapur pribadi",
+        "icon": "cooking-pot",
+        "category": "room"
+       },
+       {
+        "id": 6,
+        "name": "Ruang tamu",
+        "icon": "sofa",
+        "category": "room"
+       },
+       {
+        "id": 7,
+        "name": "Lemari pakaian",
+        "icon": "shirt",
+        "category": "room"
+       },
+       {
+        "id": 8,
+        "name": "Kulkas",
+        "icon": "refrigerator",
+        "category": "room"
+       },
+       {
+        "id": 9,
+        "name": "Handuk & perlengkapan mandi",
+        "icon": "bath",
+        "category": "room"
+       },
+       {
+        "id": 10,
+        "name": "Kipas angin plafon",
+        "icon": "wind",
+        "category": "room"
+       }
+      ]
+     },
+     {
+      "id": 2,
+      "name": "Two Bedroom Double Loft",
+      "description": "Loft luas dengan dua kamar tidur queen, dapur pribadi dan ruang tamu. Pas untuk keluarga atau teman perjalanan.",
+      "max_guests": 4,
+      "bed_type": "2 Queen",
+      "size_sqm": 60,
+      "base_price": 1050000,
+      "weekend_price": null,
+      "cover_image": null,
+      "amenities": [
+       {
+        "id": 1,
+        "name": "Wi-Fi cepat",
+        "icon": "wifi",
+        "category": "room"
+       },
+       {
+        "id": 2,
+        "name": "AC",
+        "icon": "snowflake",
+        "category": "room"
+       },
+       {
+        "id": 3,
+        "name": "Smart TV",
+        "icon": "tv",
+        "category": "room"
+       },
+       {
+        "id": 4,
+        "name": "Kamar mandi shower",
+        "icon": "shower-head",
+        "category": "room"
+       },
+       {
+        "id": 5,
+        "name": "Dapur pribadi",
+        "icon": "cooking-pot",
+        "category": "room"
+       },
+       {
+        "id": 6,
+        "name": "Ruang tamu",
+        "icon": "sofa",
+        "category": "room"
+       },
+       {
+        "id": 7,
+        "name": "Lemari pakaian",
+        "icon": "shirt",
+        "category": "room"
+       },
+       {
+        "id": 8,
+        "name": "Kulkas",
+        "icon": "refrigerator",
+        "category": "room"
+       },
+       {
+        "id": 9,
+        "name": "Handuk & perlengkapan mandi",
+        "icon": "bath",
+        "category": "room"
+       },
+       {
+        "id": 10,
+        "name": "Kipas angin plafon",
+        "icon": "wind",
+        "category": "room"
+       }
+      ]
+     }
+    ],
+    "promotions": [
+     {
+      "id": 1,
+      "title": "Weekly Stay",
+      "description": "Hemat 10% untuk menginap 7 malam atau lebih.",
+      "code": null,
+      "discount_type": "percent",
+      "discount_value": 10,
+      "min_nights": 7,
+      "start_date": null,
+      "end_date": null,
+      "banner_image": null,
+      "is_featured": true,
+      "property": null
+     },
+     {
+      "id": 2,
+      "title": "Monthly Stay",
+      "description": "Hemat 20% untuk menginap 28 malam atau lebih.",
+      "code": null,
+      "discount_type": "percent",
+      "discount_value": 20,
+      "min_nights": 28,
+      "start_date": null,
+      "end_date": null,
+      "banner_image": null,
+      "is_featured": true,
+      "property": null
+     },
+     {
+      "id": 3,
+      "title": "Early Bird",
+      "description": "Kode EARLY10: diskon 10%, minimal 3 malam.",
+      "code": "EARLY10",
+      "discount_type": "percent",
+      "discount_value": 10,
+      "min_nights": 3,
+      "start_date": null,
+      "end_date": null,
+      "banner_image": null,
+      "is_featured": true,
+      "property": null
+     }
+    ],
+    "nearby": []
+   }
+  },
+  "rooms": [
+   {
+    "id": 1,
+    "property_id": 1,
+    "max_guests": 2,
+    "base_price": 650000,
+    "weekend_price": null,
+    "quantity": 4,
+    "name": "One Bedroom Loft",
+    "bed_type": "1 Queen"
+   },
+   {
+    "id": 2,
+    "property_id": 1,
+    "max_guests": 4,
+    "base_price": 1050000,
+    "weekend_price": null,
+    "quantity": 2,
+    "name": "Two Bedroom Double Loft",
+    "bed_type": "2 Queen"
+   }
+  ],
+  "promotions": [
+   {
+    "id": 1,
+    "title": "Weekly Stay",
+    "description": "Hemat 10% untuk menginap 7 malam atau lebih.",
+    "code": null,
+    "discount_type": "percent",
+    "discount_value": 10,
+    "min_nights": 7,
+    "start_date": null,
+    "end_date": null,
+    "banner_image": null,
+    "is_featured": true,
+    "property": null
+   },
+   {
+    "id": 2,
+    "title": "Monthly Stay",
+    "description": "Hemat 20% untuk menginap 28 malam atau lebih.",
+    "code": null,
+    "discount_type": "percent",
+    "discount_value": 20,
+    "min_nights": 28,
+    "start_date": null,
+    "end_date": null,
+    "banner_image": null,
+    "is_featured": true,
+    "property": null
+   },
+   {
+    "id": 3,
+    "title": "Early Bird",
+    "description": "Kode EARLY10: diskon 10%, minimal 3 malam.",
+    "code": "EARLY10",
+    "discount_type": "percent",
+    "discount_value": 10,
+    "min_nights": 3,
+    "start_date": null,
+    "end_date": null,
+    "banner_image": null,
+    "is_featured": true,
+    "property": null
+   }
+  ]
+ },
+ "en": {
+  "properties": [
+   {
+    "id": 1,
+    "beds24_property_id": null,
+    "name": "Canggu Loft Studio",
+    "slug": "canggu-loft-studio",
+    "area_id": 1,
+    "type": "apartment",
+    "short_description": "",
+    "address": "Jl. Uma Dwi No. 99, Canggu, Kec. Kuta Utara, Kabupaten Badung, Bali 80361",
+    "latitude": -8.6232645,
+    "longitude": 115.1505559,
+    "base_price": 650000,
+    "max_guests": 4,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "cover_image": null,
+    "check_in_time": "14:00",
+    "check_out_time": "12:00",
+    "is_featured": true,
+    "is_active": true,
+    "sort_order": 1,
+    "area_name": "Canggu",
+    "area_slug": "canggu",
+    "from_price": 650000,
+    "amenities": [
+     {
+      "id": 11,
+      "name": "Shared swimming pool",
+      "icon": "waves",
+      "category": "property"
+     },
+     {
+      "id": 12,
+      "name": "Tropical garden",
+      "icon": "trees",
+      "category": "property"
+     },
+     {
+      "id": 13,
+      "name": "Parking",
+      "icon": "car",
+      "category": "property"
+     },
+     {
+      "id": 15,
+      "name": "Housekeeping",
+      "icon": "sparkles",
+      "category": "service"
+     },
+     {
+      "id": 16,
+      "name": "Scooter rental",
+      "icon": "bike",
+      "category": "service"
+     },
+     {
+      "id": 17,
+      "name": "Airport transfer",
+      "icon": "plane",
+      "category": "service"
+     }
+    ],
+    "promo_labels": [
+     "Weekly Stay",
+     "Monthly Stay",
+     "Early Bird"
+    ]
+   }
+  ],
+  "details": {
+   "canggu-loft-studio": {
+    "id": 1,
+    "beds24_property_id": null,
+    "name": "Canggu Loft Studio",
+    "slug": "canggu-loft-studio",
+    "area_id": 1,
+    "type": "apartment",
+    "short_description": "",
+    "address": "Jl. Uma Dwi No. 99, Canggu, Kec. Kuta Utara, Kabupaten Badung, Bali 80361",
+    "latitude": -8.6232645,
+    "longitude": 115.1505559,
+    "base_price": 650000,
+    "max_guests": 4,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "cover_image": null,
+    "check_in_time": "14:00",
+    "check_out_time": "12:00",
+    "is_featured": true,
+    "is_active": true,
+    "sort_order": 1,
+    "area_name": "Canggu",
+    "area_slug": "canggu",
+    "from_price": 650000,
+    "amenities": [
+     {
+      "id": 11,
+      "name": "Shared swimming pool",
+      "icon": "waves",
+      "category": "property"
+     },
+     {
+      "id": 12,
+      "name": "Tropical garden",
+      "icon": "trees",
+      "category": "property"
+     },
+     {
+      "id": 13,
+      "name": "Parking",
+      "icon": "car",
+      "category": "property"
+     },
+     {
+      "id": 15,
+      "name": "Housekeeping",
+      "icon": "sparkles",
+      "category": "service"
+     },
+     {
+      "id": 16,
+      "name": "Scooter rental",
+      "icon": "bike",
+      "category": "service"
+     },
+     {
+      "id": 17,
+      "name": "Airport transfer",
+      "icon": "plane",
+      "category": "service"
+     }
+    ],
+    "promo_labels": [
+     "Weekly Stay",
+     "Monthly Stay",
+     "Early Bird"
+    ],
+    "description": "",
+    "area_tagline": "",
+    "area_description": "",
+    "images": [],
+    "rooms": [
+     {
+      "id": 1,
+      "name": "One Bedroom Loft",
+      "description": "A bright split-level loft with the bedroom upstairs and an open living, dining and kitchen area below. Ideal for couples and solo travellers.",
+      "max_guests": 2,
+      "bed_type": "1 Queen",
+      "size_sqm": 40,
+      "base_price": 650000,
+      "weekend_price": null,
+      "cover_image": null,
+      "amenities": [
+       {
+        "id": 1,
+        "name": "Fast Wi-Fi",
+        "icon": "wifi",
+        "category": "room"
+       },
+       {
+        "id": 2,
+        "name": "Air conditioning",
+        "icon": "snowflake",
+        "category": "room"
+       },
+       {
+        "id": 3,
+        "name": "Smart TV",
+        "icon": "tv",
+        "category": "room"
+       },
+       {
+        "id": 4,
+        "name": "Shower room",
+        "icon": "shower-head",
+        "category": "room"
+       },
+       {
+        "id": 5,
+        "name": "Private kitchen",
+        "icon": "cooking-pot",
+        "category": "room"
+       },
+       {
+        "id": 6,
+        "name": "Living room",
+        "icon": "sofa",
+        "category": "room"
+       },
+       {
+        "id": 7,
+        "name": "Wardrobe",
+        "icon": "shirt",
+        "category": "room"
+       },
+       {
+        "id": 8,
+        "name": "Fridge",
+        "icon": "refrigerator",
+        "category": "room"
+       },
+       {
+        "id": 9,
+        "name": "Towels & toiletries",
+        "icon": "bath",
+        "category": "room"
+       },
+       {
+        "id": 10,
+        "name": "Ceiling fan",
+        "icon": "wind",
+        "category": "room"
+       }
+      ]
+     },
+     {
+      "id": 2,
+      "name": "Two Bedroom Double Loft",
+      "description": "A spacious loft with two queen bedrooms, a private kitchen and a living room. Perfect for families or friends travelling together.",
+      "max_guests": 4,
+      "bed_type": "2 Queen",
+      "size_sqm": 60,
+      "base_price": 1050000,
+      "weekend_price": null,
+      "cover_image": null,
+      "amenities": [
+       {
+        "id": 1,
+        "name": "Fast Wi-Fi",
+        "icon": "wifi",
+        "category": "room"
+       },
+       {
+        "id": 2,
+        "name": "Air conditioning",
+        "icon": "snowflake",
+        "category": "room"
+       },
+       {
+        "id": 3,
+        "name": "Smart TV",
+        "icon": "tv",
+        "category": "room"
+       },
+       {
+        "id": 4,
+        "name": "Shower room",
+        "icon": "shower-head",
+        "category": "room"
+       },
+       {
+        "id": 5,
+        "name": "Private kitchen",
+        "icon": "cooking-pot",
+        "category": "room"
+       },
+       {
+        "id": 6,
+        "name": "Living room",
+        "icon": "sofa",
+        "category": "room"
+       },
+       {
+        "id": 7,
+        "name": "Wardrobe",
+        "icon": "shirt",
+        "category": "room"
+       },
+       {
+        "id": 8,
+        "name": "Fridge",
+        "icon": "refrigerator",
+        "category": "room"
+       },
+       {
+        "id": 9,
+        "name": "Towels & toiletries",
+        "icon": "bath",
+        "category": "room"
+       },
+       {
+        "id": 10,
+        "name": "Ceiling fan",
+        "icon": "wind",
+        "category": "room"
+       }
+      ]
+     }
+    ],
+    "promotions": [
+     {
+      "id": 1,
+      "title": "Weekly Stay",
+      "description": "Save 10% when you stay 7 nights or more.",
+      "code": null,
+      "discount_type": "percent",
+      "discount_value": 10,
+      "min_nights": 7,
+      "start_date": null,
+      "end_date": null,
+      "banner_image": null,
+      "is_featured": true,
+      "property": null
+     },
+     {
+      "id": 2,
+      "title": "Monthly Stay",
+      "description": "Save 20% when you stay 28 nights or more.",
+      "code": null,
+      "discount_type": "percent",
+      "discount_value": 20,
+      "min_nights": 28,
+      "start_date": null,
+      "end_date": null,
+      "banner_image": null,
+      "is_featured": true,
+      "property": null
+     },
+     {
+      "id": 3,
+      "title": "Early Bird",
+      "description": "Code EARLY10: 10% off, minimum 3 nights.",
+      "code": "EARLY10",
+      "discount_type": "percent",
+      "discount_value": 10,
+      "min_nights": 3,
+      "start_date": null,
+      "end_date": null,
+      "banner_image": null,
+      "is_featured": true,
+      "property": null
+     }
+    ],
+    "nearby": []
+   }
+  },
+  "rooms": [
+   {
+    "id": 1,
+    "property_id": 1,
+    "max_guests": 2,
+    "base_price": 650000,
+    "weekend_price": null,
+    "quantity": 4,
+    "name": "One Bedroom Loft",
+    "bed_type": "1 Queen"
+   },
+   {
+    "id": 2,
+    "property_id": 1,
+    "max_guests": 4,
+    "base_price": 1050000,
+    "weekend_price": null,
+    "quantity": 2,
+    "name": "Two Bedroom Double Loft",
+    "bed_type": "2 Queen"
+   }
+  ],
+  "promotions": [
+   {
+    "id": 1,
+    "title": "Weekly Stay",
+    "description": "Save 10% when you stay 7 nights or more.",
+    "code": null,
+    "discount_type": "percent",
+    "discount_value": 10,
+    "min_nights": 7,
+    "start_date": null,
+    "end_date": null,
+    "banner_image": null,
+    "is_featured": true,
+    "property": null
+   },
+   {
+    "id": 2,
+    "title": "Monthly Stay",
+    "description": "Save 20% when you stay 28 nights or more.",
+    "code": null,
+    "discount_type": "percent",
+    "discount_value": 20,
+    "min_nights": 28,
+    "start_date": null,
+    "end_date": null,
+    "banner_image": null,
+    "is_featured": true,
+    "property": null
+   },
+   {
+    "id": 3,
+    "title": "Early Bird",
+    "description": "Code EARLY10: 10% off, minimum 3 nights.",
+    "code": "EARLY10",
+    "discount_type": "percent",
+    "discount_value": 10,
+    "min_nights": 3,
+    "start_date": null,
+    "end_date": null,
+    "banner_image": null,
+    "is_featured": true,
+    "property": null
+   }
+  ]
+ }
+}
